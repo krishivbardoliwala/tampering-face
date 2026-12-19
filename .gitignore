@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private credentials
+.env
+
+# Uploaded documents and face images
+uploads/*
+!uploads/.gitkeep
+
+# IDE files
+.vscode/
