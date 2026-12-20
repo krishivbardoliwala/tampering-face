@@ -1,10 +1,22 @@
 import cv2
 import os
 
+# Get the directory containing this Python file
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-DETECTION_MODEL = "face_detection_yunet_2023mar.onnx"
-RECOGNITION_MODEL = "face_recognition_sface_2021dec.onnx"
+# Model folder
+MODEL_DIR = os.path.join(BASE_DIR, "models")
 
+# Model paths
+DETECTION_MODEL = os.path.join(
+    MODEL_DIR,
+    "face_detection_yunet_2023mar.onnx"
+)
+
+RECOGNITION_MODEL = os.path.join(
+    MODEL_DIR,
+    "face_recognition_sface_2021dec.onnx"
+)
 
 def extract_face_features(image_path, detector, recognizer):
     image = cv2.imread(image_path)
